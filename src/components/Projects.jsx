@@ -1,39 +1,39 @@
 function Projects() {
     // Tumhare asli live projects ka data
     const projectsList = [
-      {
-        title: "Nike Storefront UI",
-        category: "E-Commerce Landing Page",
-        desc: "High-contrast product showcase with responsive layout and clean visual hierarchy.",
-        tech: ["HTML5", "CSS3", "JavaScript"],
-        liveLink: "https://rafay869.github.io/nike-website",
-        codeLink: "https://github.com/Rafay869"
-      },
-      {
-        title: "Dark Expense & Budget Tracker",
-        category: "Interactive Web App",
-        desc: "Real-time income and expense management tool built with a sleek dark-mode interface.",
-        tech: ["HTML5", "CSS3", "Vanilla JS"],
-        liveLink: "https://rafay869.github.io/Expense-Tracker",
-        codeLink: "https://github.com/Rafay869/Expense-Tracker"
-      },
-      {
-        title: "React Movie Explorer",
-        category: "API Web Application",
-        desc: "Dynamic movie discovery platform with instant search and responsive grid cards.",
-        tech: ["React", "Vite", "REST API"],
-        liveLink: "https://movie-app-liart-five-44.vercel.app",
-        codeLink: "https://github.com/Rafay869"
-      },
-      {
-        title: "Multi-Page E-Commerce Store",
-        category: "Full Frontend Storefront",
-        desc: "Complete shopping experience with product filtering, cart flow, and mobile-first UI.",
-        tech: ["React", "Vite", "Responsive CSS"],
-        liveLink: "https://e-commerce-project-d325.vercel.app",
-        codeLink: "https://github.com/Rafay869"
-      }
-    ];
+        {
+          title: "Personal Developer Portfolio",
+          category: "Next.js & UI Design",
+          desc: "Multi-section developer portfolio with dark/light theme switcher, working contact form, and responsive layout.",
+          tech: ["Next.js", "React", "CSS3"],
+          liveLink: "https://github.com/Rafay869",
+          codeLink: "https://github.com/Rafay869"
+        },
+        {
+          title: "React Counter App",
+          category: "Interactive State App",
+          desc: "Fast, minimal counter utility built with React hooks for instant state updates and clean dark aesthetics.",
+          tech: ["React", "Vite", "CSS3"],
+          liveLink: "https://count-app-amber-mu.vercel.app",
+          codeLink: "https://github.com/Rafay869"
+        },
+        {
+          title: "Nike Shoes Storefront",
+          category: "E-Commerce Landing Page",
+          desc: "High-contrast product showcase featuring sleek sneaker visuals, responsive layout, and clean UI hierarchy.",
+          tech: ["HTML5", "CSS3", "JavaScript"],
+          liveLink: "https://rafay869.github.io/nike-website/",
+          codeLink: "https://github.com/Rafay869"
+        },
+        {
+          title: "React Movie Explorer",
+          category: "API Web Application",
+          desc: "Dynamic movie discovery platform with instant search and responsive grid cards.",
+          tech: ["React", "Vite", "REST API"],
+          liveLink: "https://movie-app-liart-five-44.vercel.app",
+          codeLink: "https://github.com/Rafay869"
+        }
+      ];
 return (
     <section id="projects" className="section-padding">
       <div className="container">
