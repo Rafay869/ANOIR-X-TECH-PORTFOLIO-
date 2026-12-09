@@ -26,7 +26,7 @@ function Navbar() {
             Process
           </a>
           <a
-            href="#contacts"
+            href="#contact"
             className="nav-cta"
             onClick={() => setMenuOpen(false)}
           >
