@@ -43,8 +43,8 @@ function Contact() {
             </p>
 
             <div className="social-links">
-              <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram ↗</a>
-              <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook ↗</a>
+              <a href="https://instagram.com/anoir_x_tech_47?|qvp=eGoyaWNqcHYwbTkw" target="_blank" rel="noreferrer">Instagram ↗</a>
+              <a href="https://facebook.com/share/1APZVBo6Lm/" target="_blank" rel="noreferrer">Facebook ↗</a>
               <a href="https://github.com/Rafay869" target="_blank" rel="noreferrer">GitHub ↗</a>
             </div>
           </div>
