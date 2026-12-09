@@ -6,7 +6,7 @@ function Projects() {
           category: "Next.js & UI Design",
           desc: "Multi-section developer portfolio with dark/light theme switcher, working contact form, and responsive layout.",
           tech: ["Next.js", "React", "CSS3"],
-          liveLink: "https://github.com/Rafay869",
+          liveLink: "https://portfolio-rafay-alpha.vercel.app/",
           codeLink: "https://github.com/Rafay869"
         },
         {
